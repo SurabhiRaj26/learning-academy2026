@@ -76,5 +76,5 @@ app.post("/api/chat", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`learning academy API running at http://localhost:${PORT}`);
+  console.log(`learning academy 2026 API running at http://localhost:${PORT}`);
 });

@@ -72,7 +72,7 @@ function App() {
   const [activeVideoCourseId, setActiveVideoCourseId] = useState("");
   const [showVideoModal, setShowVideoModal] = useState(false);
   const [messages, setMessages] = useState([
-    { role: "ai", text: "Hello! I am your assistant for learning academy LMS." },
+    { role: "ai", text: "Hello! I am your assistant for learning academy 2026 LMS." },
   ]);
   const [input, setInput] = useState("");
   const [chatLoading, setChatLoading] = useState(false);
@@ -173,7 +173,7 @@ function App() {
         ...prev,
         {
           role: "ai",
-          text: "Great question. learning academy recommends one coding track and one AI track this month.",
+            text: "Great question. learning academy 2026 recommends one coding track and one AI track this month.",
         },
       ]);
     } finally {
@@ -225,7 +225,7 @@ function App() {
     <>
       <header className="topbar">
         <div className="container topbar-inner">
-          <div className="brand">learning academy</div>
+          <div className="brand">learning academy 2026</div>
           <nav className="nav-links">
             <NavLink to="/" end className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}>
               Home
@@ -257,7 +257,7 @@ function App() {
                   <h1>
                     Master the <span className="highlight">Future</span>
                     <br />
-                    with learning academy
+                    with learning academy 2026
                   </h1>
                   <p>
                     Join thousands of students learning cutting-edge engineering, coding, and AI
@@ -375,7 +375,7 @@ function App() {
                     <p>
                       <strong>Email:</strong> {user.email}
                     </p>
-                    <p>Keep building your learning streak with learning academy.</p>
+                    <p>Keep building your learning streak with learning academy 2026.</p>
                     <p>
                       <strong>Courses Enrolled:</strong> {enrolledCourses.length}
                     </p>
@@ -420,8 +420,8 @@ function App() {
 
       <footer className="footer">
         <div className="container footer-grid">
-          <a href="#">learning academy Business</a>
-          <a href="#">Teach on learning academy</a>
+          <a href="#">learning academy 2026 Business</a>
+          <a href="#">Teach on learning academy 2026</a>
           <a href="#">About us</a>
           <a href="#">Help and Support</a>
         </div>
